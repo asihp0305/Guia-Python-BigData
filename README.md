@@ -39,5 +39,5 @@ Estoy aprendiendo, así que seguro que hay cosas que se pueden hacer mejor. **Cu
 
 ## 📫 Contacto
 
-- LinkedIn: [tu enlace aquí]
+- LinkedIn: https://www.linkedin.com/in/asier-hernandez-parra/
 - GitHub: [@asihp0305](https://github.com/asihp0305)
